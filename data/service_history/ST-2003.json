@@ -1,0 +1,29 @@
+{
+  "equipment_id": "ST-2003",
+  "model": "SST-400",
+  "records": [
+    {
+      "date": "2026-11-10",
+      "work_done": "Condenser air-ejector and vacuum breaker inspection",
+      "parts_replaced": [
+        "Vacuum breaker gasket"
+      ],
+      "technician_notes": "Condenser backpressure drifted upward during peak ambient cooling water temp."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on ST-2003 (SST-400). Minor normal wear metals within baseline."
+    }
+  ]
+}

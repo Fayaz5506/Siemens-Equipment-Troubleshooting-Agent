@@ -1,0 +1,29 @@
+{
+  "equipment_id": "GT-1002",
+  "model": "SGT-800",
+  "records": [
+    {
+      "date": "2026-10-05",
+      "work_done": "Lube oil duplex filter bank changeover (Bank A -> Bank B)",
+      "parts_replaced": [
+        "10-micron oil filter cartridge"
+      ],
+      "technician_notes": "Observed elevated differential pressure (0.75 bar) across Bank A and sluggish pressure regulating valve response."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on GT-1002 (SGT-800). Minor normal wear metals within baseline."
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "equipment_id": "CP-3003",
+  "model": "STC-SV",
+  "records": [
+    {
+      "date": "2026-11-18",
+      "work_done": "Radial bearing #1/#2 oil supply orifice cleaning",
+      "parts_replaced": [
+        "Bearing housing mist eliminator filter"
+      ],
+      "technician_notes": "Intermittent 0.45X sub-synchronous whirl detected during speed ramp."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on CP-3003 (STC-SV). Minor normal wear metals within baseline."
+    }
+  ]
+}

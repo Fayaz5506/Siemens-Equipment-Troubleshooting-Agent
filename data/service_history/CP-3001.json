@@ -1,0 +1,29 @@
+{
+  "equipment_id": "CP-3001",
+  "model": "STC-SV",
+  "records": [
+    {
+      "date": "2026-10-29",
+      "work_done": "Anti-surge recycle valve actuator stroke calibration",
+      "parts_replaced": [
+        "Positioner I/P transducer"
+      ],
+      "technician_notes": "Valve exhibited 4% hysteresis near closed position; suction strainer showed partial scale buildup."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on CP-3001 (STC-SV). Minor normal wear metals within baseline."
+    }
+  ]
+}

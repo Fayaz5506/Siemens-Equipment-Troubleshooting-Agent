@@ -1,0 +1,19 @@
+# Python / Venv
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Secrets & Local Env
+.env
+
+# Generated Vector DB & Runtime State
+data/chroma_db/
+data/audit_log.jsonl
+data/checkpoints.sqlite
+
+# OS / Editor
+.DS_Store
+*.log

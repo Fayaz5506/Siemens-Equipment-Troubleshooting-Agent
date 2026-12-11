@@ -1,0 +1,29 @@
+{
+  "equipment_id": "GT-1003",
+  "model": "SGT-800",
+  "records": [
+    {
+      "date": "2026-10-18",
+      "work_done": "Offline compressor crank wash and inlet filter check",
+      "parts_replaced": [
+        "Coalescer filter stage 1"
+      ],
+      "technician_notes": "Oily soot deposits found on IGV and Stage 1-3 blades due to upstream mist carryover; partial recovery achieved."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on GT-1003 (SGT-800). Minor normal wear metals within baseline."
+    }
+  ]
+}

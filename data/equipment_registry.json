@@ -1,0 +1,479 @@
+{
+  "GT-1001": {
+    "equipment_id": "GT-1001",
+    "model": "SGT-800",
+    "type": "Gas Turbine",
+    "location": "Plant Alpha - Bay 1 (Combined Cycle Unit A)",
+    "install_date": "2019-04-15",
+    "status": "Running - Alarm",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 4.5,
+        "warning": 4.5,
+        "critical": 7.1,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 85.0,
+        "warning": 85.0,
+        "critical": 95.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.8,
+        "warning": 2.8,
+        "critical": 2.2,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 580.0,
+        "warning": 580.0,
+        "critical": 605.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 6450.0,
+        "normal_max": 6750.0,
+        "warning": 6800.0,
+        "critical": 6950.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 0.96,
+        "warning": 0.94,
+        "critical": 0.9,
+        "direction": "low"
+      }
+    }
+  },
+  "GT-1002": {
+    "equipment_id": "GT-1002",
+    "model": "SGT-800",
+    "type": "Gas Turbine",
+    "location": "Plant Alpha - Bay 2 (Combined Cycle Unit B)",
+    "install_date": "2020-08-22",
+    "status": "Running - Warning",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 4.5,
+        "warning": 4.5,
+        "critical": 7.1,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 85.0,
+        "warning": 85.0,
+        "critical": 95.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.8,
+        "warning": 2.8,
+        "critical": 2.2,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 580.0,
+        "warning": 580.0,
+        "critical": 605.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 6450.0,
+        "normal_max": 6750.0,
+        "warning": 6800.0,
+        "critical": 6950.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 0.96,
+        "warning": 0.94,
+        "critical": 0.9,
+        "direction": "low"
+      }
+    }
+  },
+  "GT-1003": {
+    "equipment_id": "GT-1003",
+    "model": "SGT-800",
+    "type": "Gas Turbine",
+    "location": "Plant Beta - Peaking Station 1",
+    "install_date": "2018-11-05",
+    "status": "Running - Degraded",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 4.5,
+        "warning": 4.5,
+        "critical": 7.1,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 85.0,
+        "warning": 85.0,
+        "critical": 95.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.8,
+        "warning": 2.8,
+        "critical": 2.2,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 580.0,
+        "warning": 580.0,
+        "critical": 605.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 6450.0,
+        "normal_max": 6750.0,
+        "warning": 6800.0,
+        "critical": 6950.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 0.96,
+        "warning": 0.94,
+        "critical": 0.9,
+        "direction": "low"
+      }
+    }
+  },
+  "ST-2001": {
+    "equipment_id": "ST-2001",
+    "model": "SST-400",
+    "type": "Steam Turbine",
+    "location": "Plant Alpha - Steam Header East",
+    "install_date": "2017-06-12",
+    "status": "Running - Alarm",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 4.0,
+        "warning": 4.0,
+        "critical": 6.5,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 82.0,
+        "warning": 82.0,
+        "critical": 92.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.5,
+        "warning": 2.5,
+        "critical": 1.9,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 115.0,
+        "warning": 115.0,
+        "critical": 135.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 2950.0,
+        "normal_max": 3050.0,
+        "warning": 3100.0,
+        "critical": 3200.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 38.0,
+        "warning": 35.0,
+        "critical": 31.0,
+        "direction": "low"
+      }
+    }
+  },
+  "ST-2002": {
+    "equipment_id": "ST-2002",
+    "model": "SST-400",
+    "type": "Steam Turbine",
+    "location": "Plant Beta - Cogeneration Hall 2",
+    "install_date": "2021-02-19",
+    "status": "Running - Warning",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 4.0,
+        "warning": 4.0,
+        "critical": 6.5,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 82.0,
+        "warning": 82.0,
+        "critical": 92.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.5,
+        "warning": 2.5,
+        "critical": 1.9,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 115.0,
+        "warning": 115.0,
+        "critical": 135.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 2950.0,
+        "normal_max": 3050.0,
+        "warning": 3100.0,
+        "critical": 3200.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 38.0,
+        "warning": 35.0,
+        "critical": 31.0,
+        "direction": "low"
+      }
+    }
+  },
+  "ST-2003": {
+    "equipment_id": "ST-2003",
+    "model": "SST-400",
+    "type": "Steam Turbine",
+    "location": "Plant Gamma - Process Drive 4",
+    "install_date": "2019-09-30",
+    "status": "Running - Warning",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 4.0,
+        "warning": 4.0,
+        "critical": 6.5,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 82.0,
+        "warning": 82.0,
+        "critical": 92.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.5,
+        "warning": 2.5,
+        "critical": 1.9,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 115.0,
+        "warning": 115.0,
+        "critical": 135.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 2950.0,
+        "normal_max": 3050.0,
+        "warning": 3100.0,
+        "critical": 3200.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 38.0,
+        "warning": 35.0,
+        "critical": 31.0,
+        "direction": "low"
+      }
+    }
+  },
+  "CP-3001": {
+    "equipment_id": "CP-3001",
+    "model": "STC-SV",
+    "type": "Centrifugal Compressor",
+    "location": "Plant Beta - Gas Compression Train 1",
+    "install_date": "2020-01-14",
+    "status": "Running - Alarm",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 3.8,
+        "warning": 3.8,
+        "critical": 6.2,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 80.0,
+        "warning": 80.0,
+        "critical": 90.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.6,
+        "warning": 2.6,
+        "critical": 2.0,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 145.0,
+        "warning": 145.0,
+        "critical": 165.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 8800.0,
+        "normal_max": 9300.0,
+        "warning": 9450.0,
+        "critical": 9700.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 0.88,
+        "warning": 0.8,
+        "critical": 0.7,
+        "direction": "low"
+      }
+    }
+  },
+  "CP-3002": {
+    "equipment_id": "CP-3002",
+    "model": "STC-SV",
+    "type": "Centrifugal Compressor",
+    "location": "Plant Gamma - Export Pipeline Skid A",
+    "install_date": "2018-05-08",
+    "status": "Running - Warning",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 3.8,
+        "warning": 3.8,
+        "critical": 6.2,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 80.0,
+        "warning": 80.0,
+        "critical": 90.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.6,
+        "warning": 2.6,
+        "critical": 2.0,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 145.0,
+        "warning": 145.0,
+        "critical": 165.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 8800.0,
+        "normal_max": 9300.0,
+        "warning": 9450.0,
+        "critical": 9700.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 0.88,
+        "warning": 0.8,
+        "critical": 0.7,
+        "direction": "low"
+      }
+    }
+  },
+  "CP-3003": {
+    "equipment_id": "CP-3003",
+    "model": "STC-SV",
+    "type": "Centrifugal Compressor",
+    "location": "Plant Gamma - Export Pipeline Skid B",
+    "install_date": "2022-03-25",
+    "status": "Running - Warning",
+    "thresholds": {
+      "vibration_mm_s": {
+        "unit": "mm/s",
+        "normal_max": 3.8,
+        "warning": 3.8,
+        "critical": 6.2,
+        "direction": "high"
+      },
+      "bearing_temp_C": {
+        "unit": "C",
+        "normal_max": 80.0,
+        "warning": 80.0,
+        "critical": 90.0,
+        "direction": "high"
+      },
+      "oil_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 2.6,
+        "warning": 2.6,
+        "critical": 2.0,
+        "direction": "low"
+      },
+      "exhaust_temp_C": {
+        "unit": "C",
+        "normal_max": 145.0,
+        "warning": 145.0,
+        "critical": 165.0,
+        "direction": "high"
+      },
+      "rpm": {
+        "unit": "rpm",
+        "normal_min": 8800.0,
+        "normal_max": 9300.0,
+        "warning": 9450.0,
+        "critical": 9700.0,
+        "direction": "band"
+      },
+      "inlet_pressure_bar": {
+        "unit": "bar",
+        "normal_min": 0.88,
+        "warning": 0.8,
+        "critical": 0.7,
+        "direction": "low"
+      }
+    }
+  }
+}

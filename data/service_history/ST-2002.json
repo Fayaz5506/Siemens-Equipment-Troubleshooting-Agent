@@ -1,0 +1,29 @@
+{
+  "equipment_id": "ST-2002",
+  "model": "SST-400",
+  "records": [
+    {
+      "date": "2026-11-02",
+      "work_done": "Labyrinth gland seal clearance check after rapid thermal startup",
+      "parts_replaced": [
+        "Gland steam regulator diaphragm"
+      ],
+      "technician_notes": "Brief 1X vibration excursion during startup hold; minor seal rub suspected."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on ST-2002 (SST-400). Minor normal wear metals within baseline."
+    }
+  ]
+}

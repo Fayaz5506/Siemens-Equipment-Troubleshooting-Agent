@@ -1,0 +1,35 @@
+{
+  "equipment_id": "GT-1001",
+  "model": "SGT-800",
+  "records": [
+    {
+      "date": "2026-11-15",
+      "work_done": "Vibration trend baseline update",
+      "parts_replaced": [],
+      "technician_notes": "Bearing #2 1X/sub-synchronous vibration trending upward from 2.4 to 3.9 mm/s under full load."
+    },
+    {
+      "date": "2026-09-28",
+      "work_done": "Bearing #2 oil return inspection & alignment check",
+      "parts_replaced": [
+        "Bearing #2 RTD sensor B"
+      ],
+      "technician_notes": "Noted slight trace of tin/antimony particles on Bearing #2 strainer and 0.04 mm coupling offset; scheduled bearing pad inspection."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on GT-1001 (SGT-800). Minor normal wear metals within baseline."
+    }
+  ]
+}

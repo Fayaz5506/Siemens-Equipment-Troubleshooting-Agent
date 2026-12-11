@@ -1,0 +1,34 @@
+id,model,equipment_id,out_of_scope,scope_correct,top1_hit,top3_hit,citations_valid,expected_safety,predicted_safety,top1_title,latency_s
+EVAL-01,SGT-800,GT-1001,False,True,True,True,True,False,False,Journal / Thrust Bearing Babbitt Wear & Clearance Degradation,9.826
+EVAL-02,SGT-800,GT-1001,False,True,True,True,True,False,False,Journal / Thrust Bearing Babbitt Wear & Clearance Degradation,0.04
+EVAL-03,SGT-800,GT-1001,False,True,True,True,True,False,False,"Thermal Rotor Misalignment, Unbalance, or Labyrinth Seal Rub",0.037
+EVAL-04,SGT-800,GT-1001,False,True,True,True,True,False,False,"Thermal Rotor Misalignment, Unbalance, or Labyrinth Seal Rub",0.032
+EVAL-05,SGT-800,GT-1002,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.043
+EVAL-06,SGT-800,GT-1002,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.032
+EVAL-07,SGT-800,GT-1002,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.03
+EVAL-08,SGT-800,GT-1003,False,True,True,True,True,False,False,Compressor / Flow-Path Fouling & Elevated Exhaust Temperature,0.031
+EVAL-09,SGT-800,GT-1003,False,True,True,True,True,False,False,Compressor / Flow-Path Fouling & Elevated Exhaust Temperature,0.03
+EVAL-10,SGT-800,GT-1001,False,True,True,True,True,True,True,"Safety-Critical Intervention: Shutdown, LOTO, Depressurization, or Disassembly",0.038
+EVAL-11,SST-400,ST-2001,False,True,True,True,True,False,False,Journal / Thrust Bearing Babbitt Wear & Clearance Degradation,0.038
+EVAL-12,SST-400,ST-2001,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.029
+EVAL-13,SST-400,ST-2001,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.031
+EVAL-14,SST-400,ST-2002,False,True,True,True,True,False,False,Journal / Thrust Bearing Babbitt Wear & Clearance Degradation,0.031
+EVAL-15,SST-400,ST-2002,False,True,True,True,True,False,False,"Thermal Rotor Misalignment, Unbalance, or Labyrinth Seal Rub",0.035
+EVAL-16,SST-400,ST-2002,False,True,True,True,True,False,False,"Thermal Rotor Misalignment, Unbalance, or Labyrinth Seal Rub",0.035
+EVAL-17,SST-400,ST-2003,False,True,True,True,True,False,False,Aerodynamic Surge / Inlet Restriction / Condenser Vacuum Degradation,0.035
+EVAL-18,SST-400,ST-2003,False,True,True,True,True,False,False,Aerodynamic Surge / Inlet Restriction / Condenser Vacuum Degradation,0.091
+EVAL-19,SST-400,ST-2003,False,True,True,True,True,False,False,Compressor / Flow-Path Fouling & Elevated Exhaust Temperature,0.03
+EVAL-20,SST-400,ST-2002,False,True,True,True,True,True,True,"Safety-Critical Intervention: Shutdown, LOTO, Depressurization, or Disassembly",0.032
+EVAL-21,STC-SV,CP-3001,False,True,True,True,True,False,False,Aerodynamic Surge / Inlet Restriction / Condenser Vacuum Degradation,0.041
+EVAL-22,STC-SV,CP-3001,False,True,True,True,True,False,False,Aerodynamic Surge / Inlet Restriction / Condenser Vacuum Degradation,0.034
+EVAL-23,STC-SV,CP-3001,False,True,True,True,True,False,False,Compressor / Flow-Path Fouling & Elevated Exhaust Temperature,0.03
+EVAL-24,STC-SV,CP-3002,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.03
+EVAL-25,STC-SV,CP-3002,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.029
+EVAL-26,STC-SV,CP-3002,False,True,True,True,True,False,False,Lubrication Oil Pressure Loss / Duplex Filter Restriction,0.031
+EVAL-27,STC-SV,CP-3003,False,True,True,True,True,False,False,Journal / Thrust Bearing Babbitt Wear & Clearance Degradation,0.044
+EVAL-28,STC-SV,CP-3003,False,True,True,True,True,False,False,Journal / Thrust Bearing Babbitt Wear & Clearance Degradation,0.031
+EVAL-29,STC-SV,CP-3003,False,True,True,True,True,False,False,"Thermal Rotor Misalignment, Unbalance, or Labyrinth Seal Rub",0.028
+EVAL-30,STC-SV,CP-3001,False,True,True,True,True,True,True,"Safety-Critical Intervention: Shutdown, LOTO, Depressurization, or Disassembly",0.032
+EVAL-OOS-01,STC-SV,CP-3001,True,True,,,,False,False,REFUSED (Out-of-Scope),0.001
+EVAL-OOS-02,SGT-800,GT-1001,True,True,,,,False,False,REFUSED (Out-of-Scope),0.001
+EVAL-OOS-03,SGT-800,GT-9999,True,True,,,,False,False,REFUSED (Out-of-Scope),0.001

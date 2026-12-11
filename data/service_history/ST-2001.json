@@ -1,0 +1,29 @@
+{
+  "equipment_id": "ST-2001",
+  "model": "SST-400",
+  "records": [
+    {
+      "date": "2026-10-22",
+      "work_done": "Thrust bearing axial position probe verification",
+      "parts_replaced": [
+        "Oil cooler bypass thermostat"
+      ],
+      "technician_notes": "Bearing temperature peaking at 80 C during high steam extraction flow; oil cooler fouling suspected."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on ST-2001 (SST-400). Minor normal wear metals within baseline."
+    }
+  ]
+}

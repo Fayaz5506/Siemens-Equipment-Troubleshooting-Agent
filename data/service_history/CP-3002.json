@@ -1,0 +1,29 @@
+{
+  "equipment_id": "CP-3002",
+  "model": "STC-SV",
+  "records": [
+    {
+      "date": "2026-11-06",
+      "work_done": "Dry gas seal secondary vent check and lube skid inspection",
+      "parts_replaced": [
+        "Seal gas coalescer element"
+      ],
+      "technician_notes": "Slight oil mist carryover noted in primary vent; lube pump relief valve chattering at 2.8 bar."
+    },
+    {
+      "date": "2026-07-19",
+      "work_done": "Instrumentation calibration and proximity probe gap check",
+      "parts_replaced": [],
+      "technician_notes": "Verified X/Y vibration probe voltages (-9.8 VDC nominal) and RTD loop resistances."
+    },
+    {
+      "date": "2026-04-12",
+      "work_done": "Scheduled 4,000-hour borescope and lube oil spectrometric sampling",
+      "parts_replaced": [
+        "Duplex oil filter element (Bank A)",
+        "Inlet air pre-filter pads"
+      ],
+      "technician_notes": "Routine inspection on CP-3002 (STC-SV). Minor normal wear metals within baseline."
+    }
+  ]
+}

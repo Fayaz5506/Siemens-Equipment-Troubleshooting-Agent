@@ -1,0 +1,54 @@
+{
+  "tech_01": {
+    "technician_id": "tech_01",
+    "name": "Marcus Weber",
+    "role": "technician",
+    "shift": "Day Shift - Plant Alpha",
+    "assigned_equipment": [
+      "GT-1001",
+      "GT-1002",
+      "ST-2001",
+      "ST-2003"
+    ]
+  },
+  "tech_02": {
+    "technician_id": "tech_02",
+    "name": "Priya Nair",
+    "role": "technician",
+    "shift": "Day Shift - Plant Beta/Gamma",
+    "assigned_equipment": [
+      "ST-2002",
+      "CP-3001",
+      "CP-3002"
+    ]
+  },
+  "tech_03": {
+    "technician_id": "tech_03",
+    "name": "Lukas Meyer",
+    "role": "technician",
+    "shift": "Night Shift - Multi-Site",
+    "assigned_equipment": [
+      "GT-1003",
+      "CP-3001",
+      "CP-3003"
+    ]
+  },
+  "eng_01": {
+    "technician_id": "eng_01",
+    "name": "Dr. Elena Vance",
+    "role": "senior_engineer",
+    "shift": "Regional Lead Engineer",
+    "auth_pin_sha256": "1ec08285a725fe5e0141cc5cc8d493b342a3d12c75ae73b3acd393bc3b7d5d3a",
+    "assigned_equipment": [
+      "GT-1001",
+      "GT-1002",
+      "GT-1003",
+      "ST-2001",
+      "ST-2002",
+      "ST-2003",
+      "CP-3001",
+      "CP-3002",
+      "CP-3003"
+    ]
+  }
+}
